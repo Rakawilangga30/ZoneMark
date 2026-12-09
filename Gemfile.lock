@@ -1,0 +1,28 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    appium_lib_core (14.4.0)
+      selenium-webdriver (~> 4.21)
+    base64 (0.3.0)
+    csv (3.3.7)
+    logger (1.7.0)
+    rubyzip (3.7.0)
+    selenium-webdriver (4.54.0)
+      base64 (~> 0.2)
+      logger (~> 1.4)
+      rubyzip (>= 1.2.2, < 4.0)
+      websocket (~> 1.0)
+    websocket (1.2.11)
+
+PLATFORMS
+  x64-mingw-ucrt
+
+DEPENDENCIES
+  appium_lib_core (>= 7.0)
+  csv
+
+RUBY VERSION
+   ruby 3.4.12p148
+
+BUNDLED WITH
+   2.6.9

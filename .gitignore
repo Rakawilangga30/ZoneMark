@@ -1,0 +1,12 @@
+# Generated test outputs & captures
+output/
+
+# Local bundled ADB / scrcpy binaries
+scrcpy/
+*.exe
+*.dll
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
